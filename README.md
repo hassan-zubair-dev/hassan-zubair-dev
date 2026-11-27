@@ -1,13 +1,17 @@
+![Hassan Zubair](banner.png)
+
 <div align="center">
 
-# Hi, I'm Hassan Zubair 👋
+[![Profile views](https://komarev.com/ghpvc/?username=hassan-zubair-dev&style=flat-square&color=22c55e)](https://github.com/hassan-zubair-dev)
+[![Website](https://img.shields.io/badge/Website-no1panel.com-2ea44f?style=for-the-badge)](https://no1panel.com)
+[![Instagram](https://img.shields.io/badge/Instagram-salar__blogs-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/salar_blogs)
+[![Location](https://img.shields.io/badge/Bannu-Pakistan-0e75b6?style=for-the-badge)](https://github.com/hassan-zubair-dev)
+
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Founder+%40+No1+Panel;Laravel+%E2%80%A2+PHP+%E2%80%A2+MySQL)
 
 **Full-Stack Developer from Pakistan**
 
 I take products from an idea to live, paying customers — design, code, deployment and growth.
-
-[![Website](https://img.shields.io/badge/Website-no1panel.com-2ea44f?style=for-the-badge)](https://no1panel.com)
-[![Location](https://img.shields.io/badge/Bannu-Pakistan-0e75b6?style=for-the-badge)](https://github.com/hassan-zubair-dev)
 
 </div>
 
