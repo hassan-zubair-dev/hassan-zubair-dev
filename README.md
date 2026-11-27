@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Hassan Zubair 👋
+Full-stack developer from Pakistan. I take products from an idea to live, paying customers — design, code, deployment and growth.
 
-<!--
-**hassan-zubair-dev/hassan-zubair-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 What I've built
+- **[No1 Panel](https://no1panel.com)** — Pakistan's cheapest & fastest SMM panel. Buy Instagram followers, YouTube views, TikTok likes. JazzCash & Easypaisa payments.
+- **[NRE Ace](https://nreace.store)** — Medical MCQ bank for NRE preparation. Subscriptions, mock exams, instant marking.
+- **[The Laser Gallery](https://thelasergallery.online)** — Complete clinic management system: appointments, treatment plans, billing, WhatsApp & email templates.
+- **Online Store** — Laravel e-commerce with cash on delivery, coupons and WhatsApp orders.
+- **SSE Consultants** — Study-abroad consultancy website with 8 destinations.
 
-Here are some ideas to get you started:
+## 🛠️ Stack
+PHP · Laravel · MySQL · JavaScript · HTML/CSS · cPanel & WHM · Cloudflare
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Find me
+🌐 [no1panel.com](https://no1panel.com)
