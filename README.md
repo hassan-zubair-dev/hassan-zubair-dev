@@ -29,4 +29,4 @@ I take products from an idea to live, paying customers — design, code, deploym
 
 ## 📫 Find me
 
-🌐 **[no1panel.com](https://no1panel.com)
+🌐 [no1panel.com](https://no1panel.com)
